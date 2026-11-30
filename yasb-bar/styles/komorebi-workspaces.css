@@ -1,0 +1,57 @@
+/* ===================================================================
+   Komorebi Workspaces Widget Styles - Application Icons Mode
+   =================================================================== */
+.komorebi-workspaces {
+    padding: 0;
+}
+.komorebi-workspaces .ws-btn {
+    border: 1px solid transparent;
+    background-color: transparent;
+    margin: 0 4px;
+    margin: 0 2px;
+    padding: 2px 4px;
+    min-height: 20px;
+    border-radius: 8px;
+    color: rgba(var(--on-surface-rgb), 0.4); /* color of the dot */
+    font-size: 14px;
+}
+/* hover */
+.komorebi-workspaces .ws-btn:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}
+/* workspace with apps (capsule) */
+.komorebi-workspaces .ws-btn.populated {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+/* active workspace */
+.komorebi-workspaces .ws-btn.active {
+    background-color: var(--accent);
+    border: 1px solid var(--accent-light);
+    color: var(--on-accent);
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+/* hover on a workspace with apps or on the active one */
+.komorebi-workspaces .ws-btn.populated:hover,
+.komorebi-workspaces .ws-btn.active:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+/* app icons */
+.komorebi-workspaces .ws-btn .icon {
+    margin: 0 2px;
+    padding: 0;
+}
+.komorebi-workspaces .offline-status {
+    color: rgba(var(--on-surface-rgb), 0.5);
+    font-size: 12px;
+    padding: 0 0 0 4px;
+    font-weight: 600;
+}
+/* --- Komorebi Active Layout --- */
+.komorebi-active-layout {
+    padding: 0;
+}

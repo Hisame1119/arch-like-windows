@@ -1,0 +1,6 @@
+@import url("other.css");
+.bar { background: url(image.png); font-size: 20px; }
+.x { font-size: 1em; }
+/*
+.old { color: red; }
+*/

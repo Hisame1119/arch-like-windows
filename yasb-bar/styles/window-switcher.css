@@ -1,0 +1,43 @@
+/* ===================================================================
+   Window Switcher Widget Styles
+   =================================================================== */
+
+.window-switcher-widget {}
+.window-switcher-widget .label {}
+.window-switcher-widget .icon {
+    font-family: "JetBrainsMono NFP";
+}
+
+/* Styling for the popup container */
+.window-switcher-popup {
+    background-color: rgba(18, 19, 20, 0.4);
+    padding: 10px;
+}
+
+/* Styling for each window item */
+.window-switcher-popup .item {
+    background-color: rgba(255, 255, 255, 0);
+    border-radius: 8px;
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+/* Hover or keyboard-focus effect */
+.window-switcher-popup .item:hover,
+.window-switcher-popup .item.active {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Window title text styling */
+.window-switcher-popup .title {
+    padding: 10px 10px 5px 10px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.158);
+    font-family: "JetBrainsMono NFP";
+}

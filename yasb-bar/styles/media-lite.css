@@ -1,0 +1,198 @@
+/* ===================================================================
+   Media Lite Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.media-lite-widget {
+    padding: 0;
+    margin: 0;
+}
+
+.media-lite-widget .text {
+    padding: 0;
+}
+
+.media-lite-widget .label {
+    font-size: 12px;
+    font-family: "JetBrainsMono NFP";
+    color: #d2d6e2;
+    padding: 0 2px;
+}
+
+.media-lite-widget .title {
+    font-size: 12px;
+    font-weight: 600;
+    font-family: "JetBrainsMono NFP";
+    color: #d2d6e2;
+    padding: 0 2px;
+}
+
+.media-lite-widget .artist {
+    font-size: 11px;
+    color: #7f849c;
+    font-family: "JetBrainsMono NFP";
+    padding: 0 2px;
+}
+
+/* Popup */
+.media-lite-menu {
+    min-width: 280px;
+    max-width: 280px;
+    background-color: rgba(var(--surface-rgb), 0.55);
+}
+
+.media-lite-menu .header {
+    padding: 16px 16px 0 16px;
+}
+
+.media-lite-menu .thumbnail {
+    cursor: pointer;
+}
+
+.media-lite-menu .controls {
+    padding: 24px 16px 24px 16px;
+}
+
+.media-lite-menu .title {
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "JetBrainsMono NFP";
+    color: var(--on-surface);
+}
+
+.media-lite-menu .artist {
+    font-size: 12px;
+    font-weight: 600;
+    color: #a6adc8;
+    font-family: "JetBrainsMono NFP";
+    margin-top: 4px;
+    margin-bottom: 16px;
+}
+
+.media-lite-menu .source {
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.media-lite-menu .volume-button {
+    font-family: "Segoe Fluent Icons";
+    font-size: 16px;
+    min-width: 24px;
+    min-height: 24px;
+    color: var(--on-surface);
+}
+
+.media-lite-menu .volume-button.muted {
+    color: #a0a0a0;
+}
+
+.media-lite-menu .volume-button.unavailable {
+    color: #4e525c;
+}
+
+.media-lite-menu .volume-slider-popup {
+    background-color: rgba(24, 24, 37, 0.95);
+    border: 1px solid #45475a;
+    border-radius: 10px;
+    padding: 12px 8px;
+}
+
+.media-lite-menu .volume-slider {
+    min-height: 120px;
+    max-height: 120px;
+}
+
+.media-lite-menu .volume-slider::groove {
+    background: rgba(255, 255, 255, 0.1);
+    width: 3px;
+    border-radius: 2px;
+}
+
+.media-lite-menu .volume-slider::sub-page {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+}
+
+.media-lite-menu .volume-slider::add-page {
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+.media-lite-menu .btn {
+    font-family: "Segoe Fluent Icons";
+    font-size: 14px;
+    font-weight: 400;
+    margin: 4px 2px;
+    min-width: 40px;
+    max-width: 40px;
+    min-height: 40px;
+    max-height: 40px;
+    border-radius: 20px;
+    transition: background-color 0.08s, opacity 0.08s;
+    opacity: 1;
+    cursor: pointer;
+    color: #9498a8;
+}
+
+.media-lite-menu .btn:clicked,
+.media-lite-menu .btn:pressed {
+    opacity: 0.5;
+}
+
+.media-lite-menu .btn:hover {
+    color: var(--on-surface);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.media-lite-menu .btn.play {
+    background-color: var(--accent);
+    color: var(--on-accent);
+    font-size: 18px;
+}
+
+.media-lite-menu .btn.play:hover {
+    background-color: var(--accent);
+}
+
+.media-lite-menu .btn.shuffle.active,
+.media-lite-menu .btn.repeat.active {
+    color: var(--accent);
+}
+
+.media-lite-menu .btn.disabled:hover,
+.media-lite-menu .btn.disabled {
+    color: #4e525c;
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 1;
+    cursor: default;
+}
+
+.media-lite-menu .playback-time {
+    font-size: 11px;
+    font-family: "JetBrainsMono NFP";
+    color: #7f849c;
+}
+
+.media-lite-menu .progress-slider {
+    height: 10px;
+    margin: 2px 0;
+    border-radius: 3px;
+}
+
+.media-lite-menu .progress-slider::groove {
+    background: rgba(255, 255, 255, 0.1);
+    height: 2px;
+    border-radius: 3px;
+}
+
+.media-lite-menu .progress-slider::groove:hover {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.media-lite-menu .progress-slider::sub-page {
+    background: var(--accent);
+    border-radius: 3px;
+}

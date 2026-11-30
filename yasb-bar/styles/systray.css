@@ -1,0 +1,73 @@
+/* ===================================================================
+   Systray Widget Styles
+   =================================================================== */
+
+.systray {
+    background: transparent;
+    border: none;
+    margin: 0;
+}
+
+.systray .unpinned-container {
+    background: transparent;
+}
+
+.systray .pinned-container {
+    background: transparent;
+}
+
+.systray .button {
+    border-radius: 4px;
+    padding: 2px;
+}
+
+.systray .button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.systray .button.drag-over {
+     background: rgba(255, 255, 255, 0.4);
+}
+
+.systray .pinned-container.drop-target {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.systray .unpinned-visibility-btn {
+    border-radius: 4px;
+    height: 20px;
+    width: 16px;
+    border: none;
+    outline: none;
+    font-family: "JetBrainsMono NFP";
+    font-size: 10px;
+}
+
+.systray .unpinned-visibility-btn:checked {
+    background: transparent;
+}
+
+.systray .unpinned-visibility-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Popup styles (when show_in_popup is true) */
+.systray-popup .button.drag-over {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.systray-popup {
+    background-color: rgba(48, 48, 48, 0.6);
+    padding: 4px;
+}
+
+.systray-popup .button {
+    padding: 10px;
+    margin: 0;
+    border: 0;
+    border-radius: 6px;
+}
+
+.systray-popup .button:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}

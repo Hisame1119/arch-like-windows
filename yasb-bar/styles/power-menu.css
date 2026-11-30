@@ -1,0 +1,107 @@
+/* ===================================================================
+   Power Menu Widget Styles - Wiki Compliant (Compact Popup Mode)
+   =================================================================== */
+
+.power-menu-widget .label {
+    font-family: "Segoe Fluent Icons";
+    color: #f38ba8;
+    font-size: 14px;
+    margin: 1px 2px 0 0;
+    padding-right: 4px;
+}
+
+.power-menu-compact {
+    min-width: 260px;
+    background-color: rgba(var(--surface-rgb), 0.55);
+}
+
+.power-menu-compact .profile-info {
+    padding: 16px 16px 20px 16px;
+}
+
+.power-menu-compact .profile-info .profile-username {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+    margin-top: 4px;
+}
+
+.power-menu-compact .profile-info .profile-account-type {
+    font-size: 12px;
+    color: var(--on-accent);
+    font-weight: 600;
+    margin-top: 8px;
+    font-family: "JetBrainsMono NFP";
+    background-color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.power-menu-compact .profile-info .profile-email {
+    font-size: 13px;
+    color: rgba(var(--on-surface-rgb), 0.6);
+    margin-top: 2px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.power-menu-compact .manage-accounts {
+    font-size: 12px;
+    background-color: rgba(255, 255, 255, 0.08);
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+    padding: 2px 8px;
+    margin-top: 16px;
+    border-radius: 6px;
+    border: 1px solid rgba(88, 91, 112, 0.3);
+}
+
+.power-menu-compact .manage-accounts:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.power-menu-compact .buttons {
+    background-color: rgba(255, 255, 255, 0.05);
+    margin: 0 12px 12px 12px;
+    border-radius: 8px;
+}
+
+.power-menu-compact .button {
+    padding: 8px 16px;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.power-menu-compact .button.hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.power-menu-compact .button.lock.hover {
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+}
+
+.power-menu-compact .button.shutdown.hover {
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.power-menu-compact .button .icon {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.4);
+    padding-right: 10px;
+    min-width: 20px;
+}
+
+.power-menu-compact .button .label {
+    font-size: 13px;
+    font-weight: 600;
+    font-family: "JetBrainsMono NFP";
+    color: #a6adc8;
+}
+
+.power-menu-compact .icon.hover,
+.power-menu-compact .label.hover {
+    color: var(--on-surface);
+}

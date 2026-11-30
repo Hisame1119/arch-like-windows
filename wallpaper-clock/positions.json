@@ -1,0 +1,7 @@
+{
+  "_help": "Optional: fix the clock position for a wallpaper. Key = file name; x and y = centre of the clock in % of the screen. A size key ('1920x1080') limits it to one monitor size.",
+  "wallpapers": {
+    "example-wallpaper.png": { "x": 25, "y": 30 },
+    "example-per-size.jpg": { "1920x1080": { "x": 70, "y": 25 }, "2560x1440": { "x": 72, "y": 24 } }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.json",
+  "app_specific_configuration_path": "__APPLICATIONS_JSON__",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Insert",
+  "mouse_follows_focus": true,
+  "default_workspace_padding": 4,
+  "default_container_padding": 4,
+  "border": true,
+  "border_width": 4,
+  "border_offset": -1,
+  "border_colours": {
+    "single": "#ffb692",
+    "stack": "#ffb692",
+    "floating": "#ffb692",
+    "monocle": "#ffb692",
+    "unfocused": "#a08d85",
+    "unfocused_locked": "#a08d85"
+  },
+  "transparency": false,
+  "transparency_alpha": 240,
+  "animation": {
+    "enabled": true,
+    "duration": 400,
+    "fps": 180,
+    "style": {
+      "movement": "EaseOutBack",
+      "transparency": "Linear"
+    }
+  },
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "I",
+          "layout": "BSP"
+        },
+        {
+          "name": "II",
+          "layout": "BSP"
+        },
+        {
+          "name": "III",
+          "layout": "BSP"
+        },
+        {
+          "name": "IV",
+          "layout": "BSP"
+        },
+        {
+          "name": "V",
+          "layout": "BSP"
+        },
+        {
+          "name": "VI",
+          "layout": "BSP"
+        },
+        {
+          "name": "VII",
+          "layout": "BSP"
+        },
+        {
+          "name": "VIII",
+          "layout": "BSP"
+        },
+        {
+          "name": "IX",
+          "layout": "BSP"
+        },
+        {
+          "name": "X",
+          "layout": "BSP"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "1",
+          "layout": "BSP"
+        },
+        {
+          "name": "2",
+          "layout": "BSP"
+        },
+        {
+          "name": "3",
+          "layout": "BSP"
+        },
+        {
+          "name": "4",
+          "layout": "BSP"
+        },
+        {
+          "name": "5",
+          "layout": "BSP"
+        },
+        {
+          "name": "6",
+          "layout": "BSP"
+        },
+        {
+          "name": "7",
+          "layout": "BSP"
+        },
+        {
+          "name": "8",
+          "layout": "BSP"
+        },
+        {
+          "name": "9",
+          "layout": "BSP"
+        },
+        {
+          "name": "10",
+          "layout": "BSP"
+        }
+      ]
+    }
+  ],
+  "ignore_rules": [
+    {
+      "kind": "Title",
+      "id": "LINE",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "Phone Link",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "VALORANT-Win64-Shipping.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Path",
+      "id": "\\Riot Games\\",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Path",
+      "id": "\\steamapps\\common\\",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Exe",
+      "id": "javaw.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "Steam",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "crosvm.exe",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Google Play Game",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Riot Client",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "Spotify.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "Minecraft",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Setting",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "設定",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "SystemSettings.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Exe",
+      "id": "GoogleDriveFS.exe",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Class",
+      "id": "6571DDC4-B3AA-45e4-9D35-57C0C1E90AD5",
+      "matching_strategy": "Contains"
+    }
+  ],
+  "floating_applications": [
+    {
+      "kind": "Title",
+      "id": "Setup",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Installer",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Install",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "セットアップ",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "インストール",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Wizard",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "ウィザード",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Class",
+      "id": "#32770",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "Properties",
+      "matching_strategy": "EndsWith"
+    },
+    {
+      "kind": "Title",
+      "id": "プロパティ",
+      "matching_strategy": "EndsWith"
+    },
+    {
+      "kind": "Title",
+      "id": "Preferences",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Options",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Settings",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Open",
+      "matching_strategy": "Equals"
+    },
+    {
+      "kind": "Title",
+      "id": "Save As",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Browse",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Confirm",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Warning",
+      "matching_strategy": "Contains"
+    },
+    {
+      "kind": "Title",
+      "id": "Error",
+      "matching_strategy": "Contains"
+    }
+  ]
+}

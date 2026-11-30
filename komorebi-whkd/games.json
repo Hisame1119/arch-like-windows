@@ -1,0 +1,5 @@
+{
+  "_help": "While one of these processes runs, whkd is stopped so its hotkeys do not reach the game. Names without .exe. 'steamGames': also any window whose program is under \\steamapps\\common\\.",
+  "processes": ["VALORANT-Win64-Shipping", "javaw", "Endfield"],
+  "steamGames": true
+}

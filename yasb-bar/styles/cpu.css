@@ -1,0 +1,113 @@
+/* ===================================================================
+   CPU Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.cpu-widget {
+    padding: 0 6px;
+}
+
+.cpu-widget .icon {
+    font-size: 12px;
+}
+
+/* Threshold status classes */
+.cpu-widget .widget-container .label.status-low {
+    color: #a6e3a1;
+}
+
+.cpu-widget .widget-container .label.status-medium {
+    color: #f9e2af;
+}
+
+.cpu-widget .widget-container .label.status-high {
+    color: #fab387;
+}
+
+.cpu-widget .widget-container .label.status-critical {
+    color: #f38ba8;
+}
+
+/* CPU Popup Menu */
+.cpu-popup {
+    background-color: rgba(var(--surface-rgb), 0.4);
+    min-width: 400px;
+}
+
+.cpu-popup .header {
+    background: transparent;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(69, 71, 90, 0.5);
+}
+
+.cpu-popup .header .text {
+    font-size: 16px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+    color: var(--on-surface);
+}
+
+.cpu-popup .header .pin-btn {
+    font-size: 14px;
+    background: transparent;
+    font-family: "Segoe Fluent Icons";
+    border: none;
+    padding: 6px;
+    color: #6c7086;
+}
+
+.cpu-popup .header .pin-btn:hover {
+    color: var(--on-surface);
+}
+
+.cpu-popup .header .pin-btn.pinned {
+    color: var(--accent);
+}
+
+.cpu-popup .graph-container {
+    background: transparent;
+    min-height: 64px;
+}
+
+.cpu-popup .cpu-graph {
+    color: var(--accent);
+}
+
+.cpu-popup .cpu-graph-grid {
+    color: rgba(69, 71, 90, 0.5);
+}
+
+.cpu-popup .graph-title {
+    font-size: 12px;
+    color: #6c7086;
+    font-family: "JetBrainsMono NFP";
+    padding: 0 0 4px 14px;
+}
+
+.cpu-popup .stats {
+    background: transparent;
+    padding: 16px;
+}
+
+.cpu-popup .stats .stat-item {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(69, 71, 90, 0.5);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: 8px;
+}
+
+.cpu-popup .stats .stat-label {
+    font-size: 13px;
+    color: #6c7086;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    padding: 6px 4px 2px 4px;
+}
+
+.cpu-popup .stats .stat-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+    padding: 0 4px 12px 4px;
+}

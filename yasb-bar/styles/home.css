@@ -1,0 +1,37 @@
+/* ===================================================================
+   Home Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.home-widget {
+    padding: 0 4px 0 12px;
+}
+
+.home-widget .icon {
+    color: #b4befe;
+}
+
+.home-widget .icon:hover {
+    color: var(--on-surface);
+}
+
+.home-menu {
+    background-color: rgba(var(--surface-rgb), 0.5);
+}
+
+.home-menu .menu-item {
+    padding: 6px 48px 7px 16px;
+    font-size: 12px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+    color: var(--on-surface);
+}
+
+.home-menu .menu-item:hover {
+    background-color: rgba(128, 130, 158, 0.15);
+    color: #fff;
+}
+
+.home-menu .separator {
+    max-height: 1px;
+    background-color: rgba(128, 130, 158, 0.3);
+}

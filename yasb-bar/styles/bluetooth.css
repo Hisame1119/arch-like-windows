@@ -1,0 +1,186 @@
+/* ===================================================================
+   Bluetooth Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.bluetooth-widget {
+    padding: 0 4px;
+}
+
+.bluetooth-widget .icon {
+    font-family: "Segoe Fluent Icons";
+    color: var(--accent);
+    margin: 1px 2px 0 0;
+    font-size: 14px;
+}
+
+.bluetooth-widget .icon.bt-off,
+.bluetooth-widget .label.bt-off {
+    color: #6c7086;
+}
+
+.bluetooth-widget .icon.bt-on,
+.bluetooth-widget .label.bt-on {
+    color: var(--accent);
+}
+
+.bluetooth-widget .icon.bt-connected,
+.bluetooth-widget .label.bt-connected {
+    color: #a6e3a1;
+}
+
+/* Popup menu */
+.bluetooth-menu {
+    background: rgba(var(--surface-rgb), 0.55);
+    min-width: 320px;
+    min-height: 420px;
+}
+
+.bluetooth-menu .header {
+    padding: 12px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(88, 91, 112, 0.3);
+}
+
+.bluetooth-menu .header .title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .header .power-button {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 4px;
+    color: var(--on-surface);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 14px;
+    margin-left: 8px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .header .power-button:checked {
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+.bluetooth-menu .progress-bar {
+    min-height: 2px;
+    max-height: 2px;
+    color: var(--accent);
+}
+
+.bluetooth-menu .error-message {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 0;
+    background-color: #92242d;
+    color: #f38ba8;
+}
+
+.bluetooth-menu .section-title {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 12px 4px;
+    color: #7f849c;
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .bluetooth-item {
+    min-height: 44px;
+    padding: 6px 12px;
+    margin: 2px 4px;
+    border-radius: 6px;
+}
+
+.bluetooth-menu .bluetooth-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.bluetooth-menu .bluetooth-item.active {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.bluetooth-menu .bluetooth-item .icon {
+    font-family: "Segoe Fluent Icons";
+    font-size: 18px;
+    margin-right: 12px;
+    min-width: 28px;
+    font-weight: 400;
+    color: var(--accent);
+}
+
+.bluetooth-menu .bluetooth-item .name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .bluetooth-item .status {
+    font-size: 12px;
+    color: #7f849c;
+    font-weight: 600;
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .bluetooth-item .battery {
+    font-size: 13px;
+    font-weight: 600;
+    padding-right: 6px;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .bluetooth-item .battery-icon {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Segoe Fluent Icons";
+    color: #a6e3a1;
+}
+
+.bluetooth-menu .bluetooth-item .connect {
+    background-color: rgba(255, 255, 255, 0.12);
+    padding: 4px 12px;
+    border-radius: 4px;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .bluetooth-item .connect:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.bluetooth-menu .footer {
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid rgba(88, 91, 112, 0.3);
+}
+
+.bluetooth-menu .footer .settings-button {
+    background-color: transparent;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.bluetooth-menu .footer .scan-icon {
+    font-family: "Segoe Fluent Icons";
+    background-color: transparent;
+    border: none;
+    font-weight: 400;
+    min-width: 28px;
+    min-height: 28px;
+    color: var(--on-surface);
+    border-radius: 4px;
+}
+
+.bluetooth-menu .footer .scan-icon:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}

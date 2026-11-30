@@ -1,0 +1,31 @@
+/* ===================================================================
+   Notifications Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.notification-widget {
+    padding: 0;
+}
+
+.notification-widget .widget-container {
+    background-color: rgba(var(--surface-rgb), 0.75);
+    margin: 3px 0;
+    padding: 0 6px;
+    border-radius: 12px;
+    border: 1px solid #45475a;
+}
+
+.notification-widget .icon {
+    font-family: "Segoe Fluent Icons";
+    color: var(--on-surface);
+    font-size: 14px;
+    margin: 1px 2px 0 0;
+}
+
+.notification-widget .icon.new-notification,
+.traffic-widget .widget-container .label {
+    color: var(--on-surface);
+}
+
+.notification-widget .label.new-notification {
+    color: var(--on-surface);
+}

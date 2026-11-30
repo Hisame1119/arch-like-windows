@@ -1,0 +1,16 @@
+/* arch-like-windows: colors of the bar. Rewritten by colors.ps1 from the wallpaper; edits here are overwritten.
+   accent = primary, on-accent = on_primary, accent-dark = outline, surface = surface_container, surface-high = surface_container_high */
+:root {
+    --accent-light: #d0bcff;
+    --accent-icon: #d0bcff;
+    --accent: #d0bcff;
+    --accent-dark: #938f99;
+    --on-accent: #381e72;
+    --surface: #211f26;
+    --surface-rgb: 33, 31, 38;
+    --surface-high: #2b2930;
+    --surface-high-rgb: 43, 41, 48;
+    --on-surface: #e6e0e9;
+    --on-surface-rgb: 230, 224, 233;
+    --on-surface-variant: #cac4d0;
+}

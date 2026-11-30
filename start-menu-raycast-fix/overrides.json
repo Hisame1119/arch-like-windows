@@ -1,0 +1,127 @@
+{
+  "theme": "Raycast",
+  "styleConstants": [],
+  "controlStyles": [
+    {
+      "target": "Border#AppBorder",
+      "styles": [
+        "Background=Transparent",
+        "BorderThickness=0"
+      ]
+    },
+    {
+      "target": "Cortana.UI.Views.RichSearchBoxControl#SearchBoxControl",
+      "styles": [
+        "Margin=20,-12,10,0"
+      ]
+    },
+    {
+      "target": "Grid@SearchBoxInputStates > Border#TaskbarSearchBackground",
+      "styles": [
+        "Margin=20,-13,17,0"
+      ]
+    },
+    {
+      "target": "Grid#WebViewGrid",
+      "styles": [
+        "Margin=1,-2,1,0",
+        "CornerRadius=0"
+      ]
+    },
+    {
+      "target": "WebView2Standalone.Controls.WebView2",
+      "styles": [
+        "CornerRadius=0"
+      ]
+    }
+  ],
+  "webContentStyles": [
+    {
+      "target": "#qfContainer, #qfContainerScroll",
+      "styles": [
+        "margin: 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList",
+      "styles": [
+        "padding: 6px 0 0 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList #groups, #root #suggestionsList #topResults, #root #suggestionsList .topResults, #root #suggestionsList .groupContainer, #root #suggestionsList .suggsListContainer, #root #suggestionsList .suggsList, #root #suggestionsList ul.suggsList",
+      "styles": [
+        "padding-left: 0 !important",
+        "padding-right: 0 !important",
+        "margin-left: 0 !important",
+        "margin-right: 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList li.suggestion:not(.groupHeader)",
+      "styles": [
+        "margin: 0 !important",
+        "padding: 0 !important",
+        "background: transparent !important",
+        "border-radius: 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList li.suggestion:not(.groupHeader) > .suggContainer",
+      "styles": [
+        "margin: 1px 8px !important",
+        "padding: 0 !important",
+        "height: 40px !important",
+        "min-height: 40px !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList li.suggestion.selected > .suggContainer, #root #suggestionsList li.suggestion[aria-selected=\"true\"] > .suggContainer",
+      "styles": [
+        "background-color: rgba(255,255,255,0.09) !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList .suggContainer .suggDetailsContainer",
+      "styles": [
+        "padding: 0 12px 0 35px !important",
+        "height: 40px !important",
+        "align-items: center !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList .suggContainer .suggDetailsContainer .iconContainer",
+      "styles": [
+        "width: 20px !important",
+        "height: 20px !important",
+        "min-width: 20px !important",
+        "min-height: 20px !important",
+        "background: transparent !important",
+        "border-radius: 0 !important",
+        "margin: 0 !important",
+        "padding: 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList .suggContainer .suggDetailsContainer .iconContainer .icon, #root #suggestionsList .suggContainer .suggDetailsContainer .iconContainer img",
+      "styles": [
+        "width: 20px !important",
+        "height: 20px !important",
+        "margin: 0 !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList .suggContainer .suggDetailsContainer .details",
+      "styles": [
+        "padding-left: 20px !important"
+      ]
+    },
+    {
+      "target": "#root #suggestionsList .groupHeader",
+      "styles": [
+        "margin: 8px 8px 2px !important",
+        "padding: 6px 0 6px 35px !important"
+      ]
+    }
+  ]
+}

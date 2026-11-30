@@ -1,0 +1,25 @@
+/* arch-like-windows yasb-bar. Colors: accent.css (rewritten from the wallpaper by colors.ps1). Widget styles: styles/ */
+@import url("accent.css");
+@import url("styles/launchpad.css");
+@import url("styles/language.css");
+@import url("styles/bluetooth.css");
+@import url("styles/traffic.css");
+@import url("styles/disk.css");
+@import url("styles/clock.css");
+@import url("styles/media.css");
+@import url("styles/media-lite.css");
+@import url("styles/open-meteo.css");
+@import url("styles/whkd.css");
+@import url("styles/home.css");
+@import url("styles/komorebi-workspaces.css");
+@import url("styles/power-menu.css");
+@import url("styles/notifications.css");
+@import url("styles/cava.css");
+@import url("styles/cpu.css");
+@import url("styles/memory.css");
+@import url("styles/quick-launch.css");
+@import url("styles/control-center.css");
+@import url("styles/taskbar.css");
+@import url("styles/window-switcher.css");
+@import url("styles/systray.css");
+@import url("styles/base.css");

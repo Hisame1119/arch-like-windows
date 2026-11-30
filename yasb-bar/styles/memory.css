@@ -1,0 +1,119 @@
+/* ===================================================================
+   Memory Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.memory-widget {
+    padding: 0;
+}
+
+.memory-widget .widget-container .icon {
+    font-size: 14px;
+    color: var(--accent);
+}
+
+/* Threshold status classes */
+.memory-widget .widget-container .label.status-low {
+    color: #a6e3a1;
+}
+
+.memory-widget .widget-container .label.status-medium {
+    color: #f9e2af;
+}
+
+.memory-widget .widget-container .label.status-high {
+    color: #fab387;
+}
+
+.memory-widget .widget-container .label.status-critical {
+    color: #f38ba8;
+}
+
+/* Progress bar */
+.memory-widget .progress-container {
+    margin-right: 6px;
+}
+
+/* Memory Popup */
+.memory-popup {
+    background-color: rgba(28, 28, 28, 0.7);
+    min-width: 400px;
+}
+
+.memory-popup .header {
+    background: transparent;
+    padding: 12px 16px;
+}
+
+.memory-popup .header .text {
+    font-size: 16px;
+    font-family: "JetBrainsMono NFP";
+    color: rgb(255, 255, 255);
+}
+
+.memory-popup .header .pin-btn {
+    font-size: 14px;
+    background: transparent;
+    font-family: "Segoe Fluent Icons";
+    border: none;
+    padding: 6px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.memory-popup .header .pin-btn:hover {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.memory-popup .header .pin-btn.pinned {
+    color: #ffffff;
+}
+
+/* Graph area */
+.memory-popup .graph-container {
+    background: transparent;
+    min-height: 64px;
+}
+
+.memory-popup .memory-graph {
+    color: var(--accent);
+}
+
+.memory-popup .memory-graph-grid {
+    color: rgba(255, 255, 255, 0.05);
+}
+
+.memory-popup .graph-title {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    font-family: "JetBrainsMono NFP";
+    padding: 0 0 4px 14px;
+}
+
+/* Stats grid */
+.memory-popup .stats {
+    background: transparent;
+    padding: 16px;
+}
+
+.memory-popup .stats .stat-item {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: 8px;
+}
+
+.memory-popup .stats .stat-label {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    padding: 6px 4px 2px 4px;
+}
+
+.memory-popup .stats .stat-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: "JetBrainsMono NFP";
+    padding: 0 4px 12px 4px;
+}

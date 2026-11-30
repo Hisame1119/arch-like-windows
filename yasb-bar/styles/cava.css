@@ -1,0 +1,10 @@
+/* ===================================================================
+   Cava Widget Styles - Wiki Compliant
+   =================================================================== */
+
+.cava-widget {
+    padding: 0;
+    margin: 0;
+}
+
+.cava-widget .widget-container {}

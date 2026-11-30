@@ -1,0 +1,174 @@
+/* ===================================================================
+   CSS Variables
+   =================================================================== */
+:root {
+    --blue: #74b0ff; /* unused; --accent from accent.css is used */
+    --mauve: #cba6f7;
+    --red: #f38ba8;
+    --yellow: #f9e2af;
+    --lavender: #b4befe;
+    --status-low: #a6e3a1;
+    --status-medium: #f9e2af;
+    --status-high: #fab387;
+    --status-critical: #f38ba8;
+}
+
+/* ===================================================================
+   Global Base Styles
+   =================================================================== */
+* {
+    font-size: 13px;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+}
+
+.yasb-bar {
+    background-color: rgba(var(--surface-rgb), 0.92);
+    border-radius: 12px;
+    border: 1px solid var(--surface-high);
+}
+
+/* Dark mode bar */
+.dark.yasb-bar {
+    background-color: rgba(var(--surface-rgb), 0.92);
+    border-color: var(--surface-high);
+}
+
+/* Light mode bar */
+.light.yasb-bar {
+    background-color: rgba(235, 235, 245, 0.9);
+    border-color: rgba(188, 192, 204, 0.85);
+}
+
+.light * {
+    color: #313244;
+}
+
+/* ===================================================================
+   Widget Container Animation (Wiki Recommended)
+   =================================================================== */
+.widget-container {
+    opacity: 1.0;
+    transition: opacity 80ms;
+    padding: 0 4px;
+}
+
+.widget-container:clicked,
+.widget-container:pressed {
+    opacity: 0.5;
+}
+
+/* ===================================================================
+   Tooltip
+   =================================================================== */
+.tooltip {
+    background-color: rgba(var(--surface-rgb), 0.95);
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    color: var(--on-surface);
+    padding: 6px 12px;
+    font-size: 12px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+}
+
+/* ===================================================================
+   Context Menu
+   =================================================================== */
+.context-menu,
+.context-menu .menu-checkbox {
+    background-color: rgba(24, 24, 37, 0.95);
+    border: none;
+    padding: 4px 0;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    color: var(--on-surface);
+}
+
+.context-menu::item,
+.context-menu .menu-checkbox {
+    background-color: transparent;
+    padding: 6px 12px;
+    margin: 2px 6px;
+    border-radius: 6px;
+    min-width: 100px;
+}
+
+.context-menu::item:selected,
+.context-menu .menu-checkbox:hover {
+    background-color: rgba(88, 91, 112, 0.5);
+    color: #ffffff;
+}
+
+.context-menu::separator {
+    height: 1px;
+    background-color: rgba(88, 91, 112, 0.3);
+    margin: 4px 8px;
+}
+
+.context-menu::item:disabled {
+    color: #585b70;
+    background-color: transparent;
+}
+
+.context-menu .menu-checkbox .checkbox {
+    border: none;
+    padding: 8px 16px;
+    font-size: 12px;
+    margin: 0;
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+}
+
+.context-menu .menu-checkbox .checkbox:unchecked {
+    color: #6c7086;
+}
+
+.context-menu .menu-checkbox .checkbox::indicator {
+    width: 12px;
+    height: 12px;
+    margin-left: 0;
+    margin-right: 8px;
+}
+
+.context-menu .menu-checkbox .checkbox::indicator:unchecked {
+    background: #444444;
+    border-radius: 2px;
+}
+
+.context-menu .menu-checkbox .checkbox::indicator:checked {
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+/* ===================================================================
+   Right Bar Widgets Alignment - Vertical Center
+   =================================================================== */
+.control-center-widget .icon,
+.notification-widget .icon,
+.traffic-widget .icon,
+.bluetooth-widget .icon {
+    qproperty-alignment: 'AlignVCenter | AlignCenter';
+}
+
+.control-center-widget .label,
+.notification-widget .label,
+.traffic-widget .label,
+.bluetooth-widget .label {
+    qproperty-alignment: 'AlignVCenter | AlignLeft';
+}
+
+/* ===================================================================
+   Icons in the bar follow the wallpaper (--accent-icon from accent.css).
+   Menus and popups are separate windows and keep their colors; state colors (.icon.xxx) stay as they are.
+   =================================================================== */
+.yasb-bar .icon,
+.memory-widget .widget-container .icon,
+.cpu-widget .widget-container .icon,
+.systray .unpinned-visibility-btn,
+.bluetooth-widget .label.bt-on,
+.notification-widget .icon.new-notification,
+.traffic-widget .widget-container .label {
+    color: var(--accent-icon);
+}

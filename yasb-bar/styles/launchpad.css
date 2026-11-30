@@ -1,0 +1,323 @@
+/* ===================================================================
+   Launchpad Widget Styles - Wiki Compliant
+   =================================================================== */
+
+/* Widget style */
+.launchpad-widget {
+    padding: 0 6px;
+}
+
+.launchpad-widget .label {}
+
+.launchpad-widget .icon {
+    font-size: 16px;
+    color: var(--accent);
+}
+
+/* Launchpad context menu */
+.launchpad .context-menu {
+    background-color: #202020;
+    border: none;
+    border-radius: 6px;
+    padding: 4px 0;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.launchpad .context-menu::item {
+    background-color: transparent;
+    padding: 6px 12px;
+    margin: 2px 6px;
+    border-radius: 4px;
+    min-width: 100px;
+}
+
+.launchpad .context-menu::item:selected {
+    background-color: #3a3a3a;
+    color: #ffffff;
+}
+
+.launchpad .context-menu::item:pressed {
+    background-color: #3a3a3a;
+}
+
+.launchpad .context-menu::separator {
+    height: 1px;
+    background-color: #404040;
+    margin: 4px 8px;
+}
+
+.launchpad .context-menu::item:disabled {
+    color: #666666;
+    background-color: transparent;
+}
+
+/* App dialog */
+.launchpad .app-dialog {
+    font-family: "JetBrainsMono NFP";
+    background-color: #202020;
+}
+
+.launchpad .app-dialog .buttons-container {
+    background-color: #171717;
+    margin-top: 16px;
+    border-top: 1px solid #000;
+    max-height: 80px;
+    min-height: 80px;
+    padding: 0 20px;
+}
+
+.launchpad .app-dialog .message {
+    color: #ffffff;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.launchpad .app-dialog .title-field,
+.launchpad .app-dialog .path-field,
+.launchpad .app-dialog .icon-field,
+.launchpad .app-dialog .group-field {
+    background-color: #181818;
+    border: 1px solid #303030;
+    border-radius: 4px;
+    padding: 0 6px;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 10px 0 5px 0;
+    min-height: 30px;
+}
+
+.launchpad .app-dialog .title-field:focus,
+.launchpad .app-dialog .path-field:focus,
+.launchpad .app-dialog .icon-field:focus {
+    border-bottom-color: #4cc2ff;
+}
+
+.launchpad .app-dialog .button {
+    background-color: #2d2d2d;
+    border: none;
+    border-radius: 4px;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+    min-width: 80px;
+    padding: 0 6px;
+    margin: 10px 0 5px 6px;
+    min-height: 28px;
+    outline: none;
+}
+
+.launchpad .app-dialog .buttons-container .button {
+    margin: 10px 0 5px 0;
+    font-size: 13px;
+}
+
+.launchpad .app-dialog .button:focus {
+    border: 2px solid #adadad;
+}
+
+.launchpad .app-dialog .button:focus,
+.launchpad .app-dialog .button:hover {
+    background-color: #4a4a4a;
+}
+
+.launchpad .app-dialog .button:pressed {
+    background-color: #3a3a3a;
+}
+
+.launchpad .app-dialog .button.add,
+.launchpad .app-dialog .button.save {
+    background-color: #0078d4;
+    color: #ffffff;
+}
+
+.launchpad .app-dialog .button.add:focus,
+.launchpad .app-dialog .button.save:focus,
+.launchpad .app-dialog .button.add:hover,
+.launchpad .app-dialog .button.save:hover {
+    background-color: #0066b2;
+}
+
+.launchpad .app-dialog .button.add:pressed,
+.launchpad .app-dialog .button.save:pressed {
+    background-color: #00509e;
+}
+
+.launchpad .app-dialog .button.delete {
+    background-color: #bd2d14;
+    color: #ffffff;
+}
+
+.launchpad .app-dialog .button.delete:focus,
+.launchpad .app-dialog .button.delete:hover {
+    background-color: #b30f00;
+}
+
+.launchpad .app-dialog .button.delete:pressed {
+    background-color: #a00b00;
+}
+
+.launchpad .app-dialog .warning-message {
+    background-color: #2b0b0e;
+    border: 1px solid #5a303c;
+    border-radius: 4px;
+    color: #cc9b9f;
+    font-family: "JetBrainsMono NFP";
+    font-size: 12px;
+    font-weight: 600;
+    padding: 8px 12px;
+    margin: 4px 0;
+}
+
+/* Popup */
+.launchpad .drop-overlay {
+    background-color: rgba(24, 25, 27, 0.8);
+    border: 4px dashed #3c80ff;
+}
+
+.launchpad .drop-overlay .text {
+    color: #ffffff;
+    font-family: "JetBrainsMono NFP";
+    font-size: 64px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.launchpad .launchpad-container {
+    background-color: rgba(24, 25, 27, 0.8);
+}
+
+.launchpad .search-container {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: rgba(0, 0, 0, 0.3);
+    min-height: 80px;
+    margin: 0;
+    padding: 0;
+}
+
+.launchpad .search-input {
+    max-width: 400px;
+    padding: 8px 12px;
+    font-size: 14px;
+    min-height: 24px;
+    max-height: 24px;
+    font-family: "JetBrainsMono NFP";
+    border-radius: 20px;
+    border: 2px solid rgb(53, 54, 56);
+    background-color: rgba(0, 0, 0, 0.507);
+    color: #a6adc8;
+}
+
+.launchpad .search-input:focus {
+    border: 2px solid rgb(22, 114, 190);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.launchpad .launchpad-scroll-area {
+    background-color: transparent;
+    border: none;
+}
+
+.launchpad .app-icon {
+    background-color: transparent;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    padding-top: 10px;
+    margin: 24px 6px 6px 6px;
+    max-width: 110px;
+    min-width: 110px;
+    min-height: 110px;
+    max-height: 110px;
+}
+
+.launchpad .app-icon:focus {
+    border: 2px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.launchpad .app-icon:hover {
+    border: 2px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.launchpad .app-icon .title {
+    color: #a6adc8;
+    font-family: "JetBrainsMono NFP";
+    font-size: 14px;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.launchpad .app-icon.url .title {
+    color: #52f1d2;
+}
+
+.launchpad .app-icon .icon {
+    padding: 0;
+    margin: 0;
+}
+
+/* Group icon */
+.launchpad .group-icon {
+    background-color: transparent;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    padding-top: 10px;
+    margin: 24px 6px 6px 6px;
+    max-width: 110px;
+    min-width: 110px;
+    min-height: 110px;
+    max-height: 110px;
+}
+
+.launchpad .group-icon:focus {
+    border: 2px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.launchpad .group-icon:hover {
+    border: 2px solid var(--accent);
+    background-color: rgba(255, 255, 255, 0.13);
+}
+
+.launchpad .group-icon .group-icon-container {
+    background-color: rgb(39, 40, 43);
+    border: 1px solid rgb(47, 49, 53);
+    border-radius: 8px;
+}
+
+.launchpad .group-icon .title {
+    color: #a6adc8;
+    font-family: "JetBrainsMono NFP";
+    font-size: 14px;
+    margin-top: 2px;
+    font-weight: 600;
+}
+
+.launchpad .group-icon .group-icon-container.browser {
+    background-color: rgb(33, 47, 71);
+    border-color: rgb(34, 57, 94);
+}
+
+/* Back button */
+.launchpad .group-back-button {
+    background-color: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 18px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    text-align: left;
+    padding: 0 32px;
+}
+
+.launchpad .group-back-button:hover {
+    color: #ffffff;
+}

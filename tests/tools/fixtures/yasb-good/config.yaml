@@ -1,0 +1,15 @@
+# Example theme for the checker self-test
+bars:
+  primary-bar:
+    enabled: true
+    dimensions:
+      width: "100%"
+      height: 36
+    widgets:
+      left: ["clock"]
+widgets:
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "{%H:%M}"
+      round_corners_type: "normal"

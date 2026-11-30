@@ -1,0 +1,12 @@
+# 1
+# 2
+# 3
+# 4
+# 5
+bars:
+  primary-bar:
+    dimensions:
+      height: 48
+widgets:
+  custom_thing:
+    type: "yasb.my_custom.CustomThing"

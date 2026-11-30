@@ -1,0 +1,7 @@
+:root {
+  --primary: #a8c7fa; /* tonal-spot primary */
+}
+/* bar */
+.yasb-bar { font-size: 13px; }
+.clock-widget .label { font-size: 14px; }
+.clock-popup.calendar .date-label { font-size: 88px; }

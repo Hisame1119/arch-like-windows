@@ -1,0 +1,209 @@
+/* ===================================================================
+   Open Meteo Weather Widget Styles - Wiki Compliant
+   (no API key needed - https://open-meteo.com/)
+   =================================================================== */
+
+.open-meteo-widget {
+    padding: 0 6px;
+}
+
+.open-meteo-widget .icon {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.open-meteo-widget .label {
+    font-size: 13px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+    padding-left: 4px;
+}
+
+/* Weather Card Popup */
+.open-meteo-card {
+    background-color: rgba(27, 26, 26, 0.5);
+    min-width: 500px;
+}
+
+.open-meteo-card-today .label {
+    font-size: 13px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    color: rgb(163, 163, 163);
+}
+
+.open-meteo-card-today .label.location {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "JetBrainsMono NFP";
+    color: rgb(255, 255, 255);
+}
+
+.open-meteo-card-today .label.sunrisesunset {
+    font-size: 18px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+    color: rgb(201, 204, 159);
+}
+
+.open-meteo-card-today .label.sunrisesunset-icon {
+    font-size: 18px;
+    color: rgb(201, 204, 159);
+    font-family: "JetBrainsMono NFP";
+}
+
+/* 7-day forecast cards */
+.open-meteo-card-day {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0);
+    padding: 4px;
+    min-width: 70px;
+}
+
+.open-meteo-card-day .day-name {
+    font-family: "JetBrainsMono NFP";
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.open-meteo-card-day .day-temp-max {
+    font-family: "JetBrainsMono NFP";
+    font-weight: 700;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+
+.open-meteo-card-day .day-temp-min {
+    font-family: "JetBrainsMono NFP";
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    font-size: 13px;
+}
+
+.open-meteo-card-day.active {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.open-meteo-card-day:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* Hourly chart */
+.open-meteo-card .hourly-container {
+    border: none;
+    background-color: transparent;
+    min-height: 120px;
+}
+
+.open-meteo-card .hourly-data {
+    font-size: 11px;
+    font-weight: 700;
+    font-family: "JetBrainsMono NFP";
+}
+
+.open-meteo-card .hourly-data.temperature {
+    background-color: #c9be48;
+}
+
+.open-meteo-card .hourly-data.rain {
+    background-color: #4a90e2;
+}
+
+.open-meteo-card .hourly-data.snow {
+    background-color: #a0c4ff;
+}
+
+.open-meteo-card .hourly-data .hourly-rain-animation {
+    color: rgba(150, 200, 255, 40);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.open-meteo-card .hourly-data .hourly-snow-animation {
+    color: rgba(255, 255, 255, 150);
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* Hourly forecast toggle buttons */
+.open-meteo-card .hourly-data-buttons {
+    margin-top: 11px;
+    margin-left: 11px;
+}
+
+.open-meteo-card .hourly-data-button {
+    border-radius: 4px;
+    min-height: 24px;
+    min-width: 24px;
+    max-width: 24px;
+    max-height: 24px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.3);
+    border: 1px solid transparent;
+}
+
+.open-meteo-card .hourly-data-button.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Location search dialog */
+.open-meteo-card .search-head {
+    font-size: 18px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.open-meteo-card .search-description {
+    font-size: 14px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    padding-bottom: 8px;
+}
+
+.open-meteo-card .no-data-icon {
+    font-size: 88px;
+}
+
+.open-meteo-card .no-data-text {
+    font-size: 16px;
+    font-family: "JetBrainsMono NFP";
+    font-weight: 400;
+}
+
+.open-meteo-card .search-input {
+    padding: 8px 12px;
+    border: 1px solid #5e6070;
+    border-radius: 6px;
+    background-color: rgba(var(--surface-rgb), 0.1);
+    color: var(--on-surface);
+    font-family: "JetBrainsMono NFP";
+    font-size: 14px;
+}
+
+.open-meteo-card .search-input:focus {
+    border: 1px solid var(--accent);
+    background-color: rgba(var(--surface-rgb), 0.2);
+}
+
+.open-meteo-card .search-results {
+    border: 1px solid #45475a00;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0);
+    color: #cbced8;
+    font-size: 13px;
+    font-family: "JetBrainsMono NFP";
+}
+
+.open-meteo-card .search-results::item {
+    padding: 6px;
+}
+
+.open-meteo-card .search-results::item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
