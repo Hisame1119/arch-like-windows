@@ -12,7 +12,8 @@ Right: tray, disk, language, network traffic, Bluetooth, control centre, notific
 
 - YASB: `winget install --id AmN.yasb`
 - JetBrainsMono Nerd Font: https://www.nerdfonts.com/font-downloads
-- Optional: komorebi (workspace widgets), wallpaper-sync (colors from the wallpaper; without it the Windows accent color is used)
+- komorebi for the workspace and layout widgets. **Not using komorebi?** Those two widgets hide themselves. To show your running apps there instead, edit `config.yaml`: in `widgets.center`, replace `"komorebi_workspaces"` and `"komorebi_active_layout"` with `"taskbar"` (already defined and styled).
+- Optional: wallpaper-sync (colors from the wallpaper; without it the Windows accent color is used)
 
 ## Install / uninstall
 

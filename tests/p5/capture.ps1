@@ -57,6 +57,13 @@ try {
   Start-Sleep -Seconds 2
   $r = Invoke-InUserSession -Script (Join-Path $lib 'capture-screen.ps1') -Arguments (Join-Path $Out 'preview-calendar.png') -Limited; $r.Output
   [void](Invoke-InUserSession -Script (Join-Path $lib 'click-clock.ps1') -Limited)   # close it
+  # the setup for people without komorebi: running apps in place of the workspace widgets
+  Get-Process yasb -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Seconds 2
+  [IO.File]::WriteAllText($yaml, ([IO.File]::ReadAllText($yaml) -replace '(\n\s+)- "komorebi_workspaces"', '$1- "taskbar"' -replace '\n\s+- "komorebi_active_layout"', ''))
+  Start-Yasb $cfg
+  Start-Sleep -Seconds 10
+  [void](Invoke-InUserSession -Script (Join-Path $lib 'click-desktop.ps1') -Limited)
+  $r = Invoke-InUserSession -Script (Join-Path $lib 'capture-screen.ps1') -Arguments (Join-Path $Out 'preview-taskbar.png') -Limited; $r.Output
 } finally {
   Get-Process yasb -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Seconds 2
   Start-Yasb ''

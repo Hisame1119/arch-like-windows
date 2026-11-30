@@ -38,7 +38,7 @@ Arch Tonal brings the look of **DankMaterialShell on Hyprland (Arch Linux)** to 
   - Left: launcher, active window, window switcher.
   - Centre: memory and CPU, media, komorebi workspaces as dots, layout, clock with calendar, weather.
   - Right: tray, disk, language, traffic, Bluetooth, a control center (volume, microphone, brightness, power plan, media), notifications and a power menu.
-- **Only built-in widgets.** Nothing to install besides YASB and a Nerd Font. Komorebi is optional.
+- **Only built-in widgets.** Nothing to install besides YASB and a Nerd Font. Komorebi drives the workspace widgets; without it, a running-apps taskbar can take their place (see Requirements).
 
 How it differs from similar themes:
 - *Shibumi* and *dots windows* also take their look from Hyprland. They use hand-picked palettes; Arch Tonal uses Material 3 tonal roles, so a generated scheme fits without editing selectors.
@@ -53,7 +53,8 @@ Credits:
 ## Requirements
 
 - [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads). The styles use the "JetBrainsMono NFP" family.
-- Optional: [komorebi](https://github.com/LGUG2Z/komorebi) for the workspace and layout widgets.
+- [komorebi](https://github.com/LGUG2Z/komorebi). The centre of the bar shows komorebi workspaces and the layout.
+- **Not using komorebi?** The two komorebi widgets hide themselves. To show your running apps there instead, edit `config.yaml`: in `widgets.center`, replace `"komorebi_workspaces"` and `"komorebi_active_layout"` with `"taskbar"`. The taskbar widget is already defined and styled in this theme (third preview image). Its options are described at https://github.com/amnweb/yasb/wiki/(Widget)-Taskbar
 - Tested with YASB 2.0.9 on Windows 11 at 1920×1080 and 100% scaling.
 
 ## Theme screenshot
@@ -64,7 +65,8 @@ Credits:
 
 - `dist/preview-1.png`: the desktop with the bar.
 - `dist/preview-2.png`: the calendar opened from the clock.
+- `dist/preview-3.png`: the setup without komorebi, with running apps in place of the workspaces.
 
-Both were taken at 1920×1080. The wallpaper is "Milky way with Matterhorn" by [Pascal Debrunner](https://unsplash.com/@debrupas) on [Unsplash](https://unsplash.com/photos/xu9ck-3xTvI), used under the Unsplash License. Add this line to About when submitting:
+All three were taken at 1920×1080. The wallpaper is "Milky way with Matterhorn" by [Pascal Debrunner](https://unsplash.com/@debrupas) on [Unsplash](https://unsplash.com/photos/xu9ck-3xTvI), used under the Unsplash License. Add this line to About when submitting:
 
 > Wallpaper in the previews: "Milky way with Matterhorn" by Pascal Debrunner on Unsplash.

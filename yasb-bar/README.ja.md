@@ -12,7 +12,8 @@ DankMaterialShell 風の [YASB](https://github.com/amnweb/yasb) の上のバー�
 
 - YASB: `winget install --id AmN.yasb`
 - JetBrainsMono Nerd Font: https://www.nerdfonts.com/font-downloads
-- 任意: komorebi（ワークスペースの部品）、wallpaper-sync（壁紙の色。無ければ Windows のアクセント色）
+- komorebi（ワークスペースとレイアウトの部品）。**komorebi を使わないとき:** この 2 つの部品は自分で消えます。代わりに起動中のアプリを並べるには、`config.yaml` の `widgets.center` で `"komorebi_workspaces"` と `"komorebi_active_layout"` を `"taskbar"` に置き換えます（部品の定義と CSS は入っています）。
+- 任意: wallpaper-sync（壁紙の色。無ければ Windows のアクセント色）
 
 ## 入れ方と外し方
 
