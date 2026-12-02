@@ -45,14 +45,15 @@ namespace ArchLike {
       if (above == Handle) return;
       SetWindowPos(Handle, above == IntPtr.Zero ? new IntPtr(1) : above, 0, 0, 0, 0, 0x1 | 0x2 | 0x10);
     }
-    // Puts the picture (once)
-    public void Put(Bitmap bmp, int x, int y) {
+    // Puts rows top..top+height of the picture at the same place on the monitor (once)
+    public void Put(Bitmap bmp, int x, int y, int top, int height) {
       IntPtr sdc = GetDC(IntPtr.Zero), mdc = CreateCompatibleDC(sdc);
       IntPtr hb = bmp.GetHbitmap(Color.FromArgb(0)), old = SelectObject(mdc, hb);
       try {
-        // 1px shorter than the monitor: a window covering it fully counts as a full-screen app and Windows would hide the taskbar
-        var size = new SIZE { cx = bmp.Width, cy = Math.Max(1, bmp.Height - 1) }; var sp = new POINT(); var dp = new POINT { x = x, y = y };
+        var size = new SIZE { cx = bmp.Width, cy = height }; var sp = new POINT { y = top }; var dp = new POINT { x = x, y = y + top };
         var b = new BLEND { Alpha = 255, Format = 1 };
+        // move it down to the desktop before drawing; otherwise the picture flashes in front of other windows for a few frames
+        PlaceAboveDesktop();
         UpdateLayeredWindow(Handle, sdc, ref dp, ref size, mdc, ref sp, 0, ref b, 2);
         PlaceAboveDesktop();
       } finally { SelectObject(mdc, old); DeleteObject(hb); DeleteDC(mdc); ReleaseDC(IntPtr.Zero, sdc); }
@@ -107,9 +108,12 @@ namespace ArchLike {
         var mons = Wallpaper.GetMonitors();
         if (!string.IsNullOrEmpty(oldPath) && File.Exists(oldPath)) {
           foreach (var m in mons) {
-            var f = new OverlayWindow(); f.Show();
-            f.Put(Get(oldPath, m.Width, m.Height), m.Left, m.Top);   // 1px shorter, see Put
-            forms.Add(f);
+            // One window covering the whole monitor counts as a full-screen app and Windows hides the taskbar.
+            // So use two: the body, 1px shorter, and a strip for the last row (else that row shows the new picture early).
+            var bmp = Get(oldPath, m.Width, m.Height);
+            int body = Math.Max(1, m.Height - 1);
+            var f = new OverlayWindow(); f.Show(); f.Put(bmp, m.Left, m.Top, 0, body); forms.Add(f);
+            if (m.Height > 1) { var g = new OverlayWindow(); g.Show(); g.Put(bmp, m.Left, m.Top, body, m.Height - body); forms.Add(g); }
           }
           Pump(50);
         } else note = "no previous image; ";
